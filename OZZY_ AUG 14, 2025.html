@@ -1,0 +1,96 @@
+<!doctype html>
+    <html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Missing Cat - Ozzy</title>
+        <style>
+            body {
+            font-family: Arial, sans-serif;
+            background: #f8f8f8;
+            padding: 20px;
+            }
+            h1 {
+            color: purple;
+            text-align: center;
+            }
+            .card {
+            background: #fff;
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 400px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            text-align: center;
+            }
+            .card img {
+            max-width: 100%;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            }
+            .info {
+            font-size: 16px;
+            margin: 6px 0;
+            }
+            .buttons {
+            margin-top: 15px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            }
+            .btn {
+            display: block;
+            padding: 12px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            color: #fff;
+            }
+            .call { background: #28a745; }       /* green */
+            .messenger { background: #006aff; }  /* blue */
+            .print { background: #ff9800; }      /* orange */
+
+            /* PRINT STYLES */
+            @media print {
+            body { background: #fff; }
+            .buttons { display: none; }
+            .card {
+                box-shadow: none;
+                border: 2px solid black;
+            }
+            h1 {
+                color: red;
+                font-size: 28px;
+            }
+            .info {
+                font-size: 18px;
+            }
+            }
+        </style>
+    </head>
+    <body>
+        <h1>🐾 Missing Cat 🐾</h1>
+
+        <div class="card">
+            <img src="ozzy.jpg" alt="Ozzy the cat">
+            <div class="info"><strong>Name:</strong> Ozzy</div>
+            <div class="info"><strong>Breed:</strong> Siamese</div>
+            <div class="info"><strong>Color:</strong> Grey / White</div>
+            <div class="info"><strong>Collar:</strong> Violet with paw print tag</div>
+            <div class="info"><strong>Last Seen:</strong> August 14, 2025</div>
+            <div class="info"><strong>Area:</strong> Near Solcarville Market</div>
+            <div class="info"><strong>Contact:</strong> 📞 0925-868-7723</div>
+            <p style="margin-top:10px; font-weight:bold;">🙏 Please help us bring Ozzy home 🙏</p>
+
+            <div class="buttons">
+            <!-- Mama -->
+            <a href="tel:09251234567" class="btn call">📞 Call Mama</a>
+            <!-- Brother -->
+            <a href="https://www.facebook.com/fitzabejo" class="btn messenger">💬 Chat Brother</a>
+            <!-- Sister -->
+            <a href="https://www.facebook.com/faye.abejo" class="btn messenger">💬 Chat Sister</a>
+            <!-- Print Flyer -->
+            <a href="#" onclick="window.print()" class="btn print">🖨️ Print Flyer</a>
+            </div>
+        </div>
+    </body>
+</html>
